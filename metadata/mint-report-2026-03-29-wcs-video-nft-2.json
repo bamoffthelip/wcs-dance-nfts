@@ -1,0 +1,86 @@
+{
+  "reportVersion": 1,
+  "generatedAt": "2026-03-29T00:00:00Z",
+  "network": "mainnet-beta",
+  "rpc": "https://api.mainnet-beta.solana.com",
+  "series": {
+    "baseName": "WCS Video NFT #2 - Taylor and Diego",
+    "description": "A limited-edition West Coast Swing performance video.",
+    "editionTotal": 9,
+    "collectionAddress": "EWRihc6toy4VgJKdAp2RyND5QfMQAPRcrM8SN2XLw52X",
+    "royaltyBps": 500
+  },
+  "royalties": [
+    {
+      "role": "treasury",
+      "address": "8FMh51gQZHXAC39wobimWQZQwPxGEF5WakfK5h51b9Rj",
+      "share": 30
+    },
+    {
+      "role": "dancer",
+      "name": "Taylor",
+      "address": "BzNg2Q14Fs173TgQzKkseRkQmdQ6ka9nTEfPqptrg9fV",
+      "share": 35
+    },
+    {
+      "role": "dancer",
+      "name": "Diego",
+      "address": "AsitNeoe8EsH3WxtmCDGj8gCnaDgjwe4H4CpQQo4EvSZ",
+      "share": 35
+    }
+  ],
+  "assets": {
+    "videoPath": "assets/WCS NFT#2 58s.mp4",
+    "thumbnailPath": "assets/collection-image.jpg",
+    "videoUri": "https://gateway.irys.xyz/WCHdN1FfqF4wJKnHvxg_FpnpBTOBNncU-_aBly91n2I",
+    "thumbnailUri": "https://gateway.irys.xyz/KNtHkoSmowjfWKpvJNVNHdgQ2h4SZ4fuk8xM5ernEuQ",
+    "metadataUri": "https://gateway.irys.xyz/6ZRFiZQDlX8dLsvFOqkDbsmXCvPh4leDUQumuckwNlY"
+  },
+  "signerWallet": "66LDYvh9wso6Q8xtvSorh7BcP3sBgJrq9g5QXMNJfjtt",
+  "editions": [
+    {
+      "edition": 1,
+      "mintAddress": "7GWHtoeSqbx8M2BSi9WoV2uLZ4dQobjMV5wDWBGSQWN5"
+    },
+    {
+      "edition": 2,
+      "mintAddress": "CNfLot8Y7myW3tPcdhzsUmPi1ahBciztm7gWQNFc2WPb"
+    },
+    {
+      "edition": 3,
+      "mintAddress": "DVdWFC56ec6gDYed3qa894T4TcteiszHUCHdwG7JB6kG"
+    },
+    {
+      "edition": 4,
+      "mintAddress": "3GYvwphwZsS9zkokvi3eQLbGG2uAQeSfjZTsaVAAHoDa"
+    },
+    {
+      "edition": 5,
+      "mintAddress": "3fCQYu5XYc5LMTAqw4AK8imc41cDe9VM2WkZRs5LSaMw"
+    },
+    {
+      "edition": 6,
+      "mintAddress": "F3pw1u5Q2MfAvB9zKaktfaDXoUDuuWn9o1kE2DaNz4wb"
+    },
+    {
+      "edition": 7,
+      "mintAddress": "Gz3CeFjhS7zyCoovtTyTr2dwkUiPwgsrUhN34aKrb4kU"
+    },
+    {
+      "edition": 8,
+      "mintAddress": "2Zj6MkwtgCfebasmRo97ysSgCKWhNZaeiQXC534qEoRT"
+    },
+    {
+      "edition": 9,
+      "mintAddress": "GJH2Y3JCHTVfrpcyRD5pYSXppuUkKyBkqx1XVR2qKBuU",
+      "note": "Minted in follow-up run after signer wallet top-up"
+    }
+  ],
+  "status": "completed",
+  "repair": {
+    "repairedAt": "2026-03-29T21:09:52.790Z",
+    "gatewayBase": "https://gateway.irys.xyz",
+    "metadataUri": "https://gateway.irys.xyz/6ZRFiZQDlX8dLsvFOqkDbsmXCvPh4leDUQumuckwNlY",
+    "originalMetadataUri": "https://arweave.net/XaFlA2_9e_GME5f59BGs1QIZXXSgTql55VojrFCQm28"
+  }
+}

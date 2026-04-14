@@ -1,0 +1,39 @@
+{
+  "name": "wcs-dance-nfts",
+  "version": "0.1.0",
+  "description": "West Coast Swing Dance Video NFT Collection - Minting scripts and tools",
+  "author": "",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "create:collection": "npx ts-node scripts/createGenesisCollection.ts",
+    "balances": "npx ts-node scripts/checkBalances.ts",
+    "accounting:wallets": "npx ts-node scripts/exportWalletAccounting.ts",
+    "mint:limited": "npx ts-node scripts/mintLimitedEditionWithDancers.ts",
+    "mint:limited:config": "npx ts-node scripts/mintLimitedEditionWithDancers.ts config/mint-limited-edition.json",
+    "mint:limited:dryrun": "npx ts-node scripts/mintLimitedEditionWithDancers.ts --config config/mint-limited-edition.json --dryRun",
+    "repair:mint:metadata": "npx ts-node scripts/repairMintMetadata.ts --config config/mint-limited-edition.json --report metadata/mint-report-2026-03-29-wcs-video-nft-2.json",
+    "mint:ticket": "npx ts-node scripts/mintTicket.ts",
+    "airdrop": "npx ts-node scripts/airdropNfts.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@metaplex-foundation/mpl-core": "^1.8.0",
+    "@metaplex-foundation/mpl-token-metadata": "^3.2.1",
+    "@metaplex-foundation/mpl-toolbox": "^0.9.4",
+    "@metaplex-foundation/umi": "^0.9.2",
+    "@metaplex-foundation/umi-bundle-defaults": "^0.9.2",
+    "@metaplex-foundation/umi-uploader-bundlr": "^0.9.2",
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^4.0.1",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^18.11.18",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

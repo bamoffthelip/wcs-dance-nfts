@@ -1,0 +1,30 @@
+{
+  "name": "WCS Video NFT #2 - Taylor and Diego",
+  "symbol": "WCSGEN",
+  "description": "A limited-edition West Coast Swing performance video.",
+  "image": "https://gateway.irys.xyz/KNtHkoSmowjfWKpvJNVNHdgQ2h4SZ4fuk8xM5ernEuQ",
+  "animation_url": "https://gateway.irys.xyz/WCHdN1FfqF4wJKnHvxg_FpnpBTOBNncU-_aBly91n2I",
+  "attributes": [
+    {
+      "trait_type": "style",
+      "value": "West Coast Swing"
+    },
+    {
+      "trait_type": "level",
+      "value": "Champion"
+    }
+  ],
+  "properties": {
+    "category": "video",
+    "files": [
+      {
+        "uri": "https://gateway.irys.xyz/WCHdN1FfqF4wJKnHvxg_FpnpBTOBNncU-_aBly91n2I",
+        "type": "video/mp4"
+      },
+      {
+        "uri": "https://gateway.irys.xyz/KNtHkoSmowjfWKpvJNVNHdgQ2h4SZ4fuk8xM5ernEuQ",
+        "type": "image/jpeg"
+      }
+    ]
+  }
+}
